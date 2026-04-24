@@ -1,0 +1,6 @@
+engagement_tier,n_gate_30,n_gate_40,d7_gate_30_pct,d7_gate_40_pct,diff_pp,raw_p,holm_adj_p,significant_holm
+0 rounds,1937,2057,0.83,0.63,-0.19,0.4704,1.0,False
+1-10 rounds,15736,16259,1.93,1.94,0.01,0.97145,1.0,False
+11-30 rounds,10669,10904,8.59,7.82,-0.76,0.04119,0.16474,False
+31-100 rounds,10263,9979,28.4,26.23,-2.18,0.00051,0.00254,True
+100+ rounds,6094,6290,71.38,71.24,-0.14,0.86171,1.0,False

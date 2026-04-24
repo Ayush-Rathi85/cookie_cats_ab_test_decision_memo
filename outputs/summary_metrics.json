@@ -1,0 +1,95 @@
+{
+  "cookie_cats": {
+    "n_raw": 90189,
+    "n_clean": 90188,
+    "srm": {
+      "n_control": 44700,
+      "n_treatment": 45489,
+      "observed_control_share": 0.49562585237667567,
+      "chi2": 6.9024049496058275,
+      "p_value": 0.008607987810836262,
+      "srm_detected": true
+    },
+    "d1_z": {
+      "p_control": 0.4481979462627799,
+      "p_treatment": 0.44228274967574577,
+      "diff": -0.005915196587034155,
+      "rel_lift": -0.013197732466998088,
+      "z_stat": -1.787103509763628,
+      "p_value": 0.07392076034183459,
+      "ci_95_low": -0.012402509829734763,
+      "ci_95_high": 0.0005721166556664535
+    },
+    "d7_z": {
+      "p_control": 0.19018322557551623,
+      "p_treatment": 0.18200004396667327,
+      "diff": -0.00818318160884296,
+      "rel_lift": -0.04302788315888383,
+      "z_stat": -3.1574100858819936,
+      "p_value": 0.001591773177399336,
+      "ci_95_low": -0.01326336994960937,
+      "ci_95_high": -0.003102993268076549
+    },
+    "d7_boot": {
+      "diff_mean": -0.008194769133631352,
+      "ci_95_low": -0.01331989566656008,
+      "ci_95_high": -0.0029762437276061636,
+      "prob_treatment_gt_control": 0.0004
+    },
+    "d7_bayes": {
+      "control_post_mean": 0.19020174036954202,
+      "treatment_post_mean": 0.18200386090048268,
+      "prob_treatment_beats_control": 0.00098,
+      "prob_control_beats_treatment": 0.99902,
+      "expected_loss_shipping_treatment": 0.008198601007287157,
+      "expected_loss_keeping_control": 7.215382278591001e-07,
+      "diff_ci_95_low": -0.013285132767864881,
+      "diff_ci_95_high": -0.003099877263558223
+    },
+    "n_req_05pp": 97675,
+    "pwr_obs": 0.8740683945565875,
+    "aa_sim": {
+      "n_sims": 1000,
+      "alpha": 0.05,
+      "empirical_fpr": 0.053,
+      "mean_p_value": 0.5054017173657689
+    }
+  },
+  "bank": {
+    "n_raw": 41188,
+    "overall_conv_pct": 11.27,
+    "train_n": 32950,
+    "test_n": 8238,
+    "test_conv_pct": 30.83,
+    "camp_low_conv_pct": 12.45,
+    "camp_high_conv_pct": 8.7,
+    "camp_p": 0.0,
+    "best_model": "Logistic Regression",
+    "metrics": [
+      {
+        "model": "Logistic Regression (L2, C=0.2)",
+        "roc_auc": 0.7472,
+        "pr_auc": 0.5321,
+        "brier_score": 0.1912
+      },
+      {
+        "model": "HistGradientBoosting",
+        "roc_auc": 0.6632,
+        "pr_auc": 0.4503,
+        "brier_score": 0.2426
+      }
+    ],
+    "top20_capture_pct": 38.46,
+    "top20_lift": 1.92,
+    "opt_contact_pct": 99.1,
+    "opt_profit_eur": 276099.0,
+    "call_all_profit_eur": 275967.0,
+    "top_features": [
+      "previously_contacted",
+      "month",
+      "nr.employed",
+      "cons.price.idx",
+      "emp.var.rate"
+    ]
+  }
+}
